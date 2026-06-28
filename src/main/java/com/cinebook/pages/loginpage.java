@@ -1,4 +1,7 @@
 package com.cinebook.pages;
 
-public class loginpage {
+import com.cinebook.base.BaseTest;
+
+public class loginpage extends BaseTest{
+	
 }
